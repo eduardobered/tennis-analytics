@@ -1,7 +1,7 @@
 [project]
 name = "tenis-pipeline"
 version = "0.1.0"
-description = "Pipeline de dados do tenis-analytics: baixa, limpa e calcula estatísticas de tênis ATP e WTA"
+description = "Pipeline de dados do tennis-analytics: baixa, limpa e calcula estatísticas de tênis ATP e WTA"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [

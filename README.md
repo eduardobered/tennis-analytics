@@ -1,4 +1,4 @@
-# tenis-analytics
+# tennis-analytics
 
 Plataforma pública de análises estatísticas de tênis profissional, ATP e WTA.
 É um projeto de portfólio, sem fins comerciais, baseado apenas no acervo histórico

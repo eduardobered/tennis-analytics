@@ -1,6 +1,6 @@
 # web
 
-Site estático do tenis-analytics, em Next.js (App Router), TypeScript e Tailwind.
+Site estático do tennis-analytics, em Next.js (App Router), TypeScript e Tailwind.
 
 ```bash
 npm install          # instala as dependências

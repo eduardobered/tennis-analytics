@@ -9,7 +9,7 @@ const geistSans = Geist({
 });
 
 export const metadata: Metadata = {
-  title: "tenis-analytics",
+  title: "tennis-analytics",
   description: "Análises estatísticas de tênis ATP e WTA.",
 };
 
