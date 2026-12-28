@@ -1,0 +1,3 @@
+# Quebras de linha sempre LF, inclusive no Windows: evita que o Prettier e o
+# Ruff acusem diferenças entre a máquina local e o CI.
+* text=auto eol=lf

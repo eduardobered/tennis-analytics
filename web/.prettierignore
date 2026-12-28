@@ -1,0 +1,7 @@
+.next/
+out/
+coverage/
+next-env.d.ts
+package-lock.json
+# Bloco gerado e mantido pelo próprio Next.js
+AGENTS.md
