@@ -28,6 +28,7 @@ sozinho o Python 3.12 se for preciso.
 ```bash
 cd pipeline
 uv sync
+uv run baixar-dados
 uv run pytest
 uv run ruff check
 uv run ruff format
