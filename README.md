@@ -51,6 +51,11 @@ O site abre em <http://localhost:3000>. Outros comandos: `npm run build` (gera o
 O workflow `.github/workflows/ci.yml` roda em todo pull request e em todo push na `main`,
 com dois jobs, `pipeline` e `web`, que executam lint, testes e build.
 
+## Licença do código
+
+O código deste repositório está sob a [licença MIT](LICENSE). Ela não cobre os dados nem as
+estatísticas derivadas, que seguem a licença descrita abaixo.
+
 ## Dados: atribuição e licença
 
 Os dados são de **Jeff Sackmann / [Tennis Abstract](https://www.tennisabstract.com/)**

@@ -1,0 +1,36 @@
+# Atualizações mensais de dependências. Versões menores e correções chegam juntas em um
+# único PR por ecossistema; versões principais chegam em PRs separados.
+version: 2
+updates:
+  - package-ecosystem: "uv"
+    directory: "/pipeline"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      pipeline:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "npm"
+    directory: "/web"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      web:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    commit-message:
+      prefix: "chore"
+      include: "scope"
+    groups:
+      actions:
+        update-types: ["minor", "patch"]
